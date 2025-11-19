@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #000;
+}
+
+/* --- Cabeçalho (similar ao da home) --- */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* --- Estilo dos Botões do Menu (Login e Salvos) --- */
+.nav-link {
+    text-decoration: none;
+    color: #000;
+    background-color: #fff;
+    padding: 8px 20px; /* Ajustei para ficar mais harmônico */
+    border-radius: 5px;
+    border: 1px solid #000;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif; /* Garante a mesma fonte */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    
+    /* Reset específico para quando for <button> */
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    line-height: normal;
+}
+
+/* Efeito ao passar o mouse (Hover) */
+.nav-link:hover {
+    background-color: #000;
+    color: #fff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Ajuste do ícone dentro do botão Salvos */
+.nav-link i {
+    margin-right: 8px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: #000;
+    text-decoration: none;
+}
+
+.logo-container img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+/* --- Container de Detalhes do Livro --- */
+.book-details-container {
+    display: flex;
+    flex-wrap: wrap; /* Permite quebrar em telas menores */
+    gap: 40px;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+.book-cover {
+    flex: 1; /* Ocupa uma parte do espaço */
+    min-width: 250px; /* Largura mínima */
+    text-align: center;
+}
+
+.book-cover img {
+    max-width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+.book-info {
+    flex: 2; /* Ocupa duas partes do espaço */
+    min-width: 300px;
+}
+
+.book-info h1 {
+    font-size: 36px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.book-info .author {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.book-info .price {
+    font-size: 24px;
+    font-weight: 700;
+    color: #000;
+    background-color: #f0f0f0;
+    padding: 10px 15px;
+    border-radius: 5px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.book-info .description {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+
+#loading-message {
+    width: 100%;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* --- ESTILOS DO MENU LATERAL (SIDEBAR) --- */
+
+/* O fundo escuro atrás do menu */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 998;
+    display: none; /* Começa escondido */
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.overlay.active {
+    display: block;
+    opacity: 1;
+}
+
+/* O menu em si */
+.sidebar {
+    position: fixed;
+    top: 0;
+    right: -350px; /* Começa fora da tela na direita */
+    width: 300px;
+    height: 100%;
+    background-color: #fff;
+    box-shadow: -2px 0 5px rgba(0,0,0,0.2);
+    z-index: 999;
+    transition: right 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.sidebar.active {
+    right: 0; /* Desliza para dentro */
+}
+
+/* Cabeçalho do menu */
+.sidebar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.sidebar-header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+}
+
+/* Lista de livros salvos */
+.saved-books-list {
+    flex: 1;
+    overflow-y: auto;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.saved-book-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.saved-book-item img {
+    width: 50px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.saved-book-info {
+    flex: 1;
+}
+
+.saved-book-info h4 {
+    margin: 0 0 5px;
+    font-size: 14px;
+}
+
+.saved-book-info a {
+    font-size: 12px;
+    color: #007bff;
+    text-decoration: none;
+}
+
+.remove-btn {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 10px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+/* Botão de Salvar (Para usar na página de detalhes) */
+.btn-save-book {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s;
+}
+.btn-save-book:hover { background-color: #218838; }
+.btn-save-book.saved { background-color: #6c757d; cursor: default;}

@@ -1,0 +1,337 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.login-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 400px; /* Ajuste o tamanho máximo do container */
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #333;
+}
+
+.logo img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.login-caixa {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    text-align: center;
+}
+
+.textoboasvindas {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.input-grupo {
+    margin-bottom: 20px;
+}
+
+.input-grup label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #555;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: calc(100% - 24px); 
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #333;
+    transition: border-color 0.3s ease;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+}
+
+.opcoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.me-lembre {
+    display: flex;
+    align-items: center;
+    color: #555;
+    cursor: pointer;
+}
+
+.me-lembre input {
+    margin-right: 8px;
+    width: 16px;
+    height: 16px;
+    accent-color: #007bff;
+}
+
+.esqueci-senha {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.esqueci-senha:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+.btn-cadastro {
+    width: 100%;
+    padding: 14px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-bottom: 20px;
+    
+}
+
+.btn-cadastro:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+.or-divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+    color: #aaa;
+}
+
+.or-divider::before,
+.or-divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #eee;
+}
+
+.or-text {
+    padding: 0 10px;
+    background-color: #fff;
+}
+
+.btn-google {
+    width: 100%;
+    padding: 12px;
+    background-color: #fff;
+    color: #333;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-google img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.btn-google:hover {
+    background-color: #f8f8f8;
+    border-color: #ccc;
+    transform: translateY(-1px);
+}
+
+.cadastre-login{
+    margin-top: 30px;
+    font-size: 14px;
+    color: #666;
+}
+
+.cadastre-login a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.cadastre-login a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+/* BOTÃO NOTURNO AQI TROPA*/
+
+.tema {
+    position: absolute; 
+    top: 20px;
+    right: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 50%; 
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+.tema:hover {
+    background-color: #f0f0f0;
+}
+
+
+.hidden-logo {
+    display: none;
+}
+
+body.dark-mode {
+    background-color: #1a1a2e;
+    color: #e0e0e0; 
+}
+
+body.dark-mode .login-caixa {
+    background-color: #2e2e4a;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .logo {
+    color: #e0e0e0; 
+}
+
+body.dark-mode .textoboasvindas,
+body.dark-mode .cadastre-login,
+body.dark-mode .or-divider .or-text {
+    color: #bbb;
+}
+
+body.dark-mode h1 {
+    color: #fff; 
+}
+
+body.dark-mode input[type="email"],
+body.dark-mode input[type="password"] {
+    background-color: #3e3e6e;
+    border-color: #555;
+    color: #e0e0e0;
+}
+
+body.dark-mode input[type="email"]:focus,
+body.dark-mode input[type="password"]:focus {
+    border-color: #88aadd;
+    box-shadow: 0 0 0 3px rgba(136, 170, 221, 0.25);
+}
+
+body.dark-mode .me-lembre {
+    color: #bbb;
+}
+
+body.dark-mode .esqueci-senha,
+body.dark-mode .cadastre-login a {
+    color: #88aadd; 
+}
+
+body.dark-mode .esqueci-senha:hover,
+body.dark-mode .cadastre-login a:hover {
+    color: #6699cc;
+}
+
+body.dark-mode .btn-cadastro {
+    background-color: #007bff; 
+    color: #fff;
+}
+
+body.dark-mode .btn-cadastro:hover {
+    background-color: #0056b3;
+}
+
+body.dark-mode .or-divider::before,
+body.dark-mode .or-divider::after {
+    border-color: #555;
+}
+
+body.dark-mode .btn-google {
+    background-color: #4e4e7e;
+    border-color: #555;
+    color: #e0e0e0;
+}
+
+body.dark-mode .btn-google:hover {
+    background-color: #5e5e8e;
+    border-color: #666;
+}
+
+body.dark-mode .tema {
+    background-color: #3e3e6e;
+    border-color: #555;
+    color: #f5f5f5; 
+}
+
+/* tentando fazer o logo aumentar de tamanho no modo escuro  e o fade 
+#logo-img {
+    transition: opacity 0.5s, width 0.5s;
+    opacity: 1;
+}
+
+.logo-img-fade {
+    opacity: 0.3;
+}*/

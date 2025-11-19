@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalhes do Livro</title>
+    <link rel="stylesheet" href="style-book.css"> </head>
+<body>
+
+    <header class="main-header">
+    <a href="home.html" class="logo-container"> 
+        <img src="img/3bookspng.png" alt="Booknation Logo">
+        <span>Booknation</span>
+    </a>
+
+    <nav class="main-nav" style="display: flex; gap: 15px; align-items: center;">
+        <a href="index.html" class="nav-link">Login</a>
+        <button id="openSidebarBtn" class="nav-link">
+            <i class="fas fa-bookmark"></i> Salvos
+        </button>
+    </nav>
+</header>
+
+    <main id="book-details-container" class="book-details-container">
+        <p id="loading-message">Carregando detalhes do livro...</p>
+    </main>
+
+    <script src="book.js"></script> </body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booknation</title>
+    <link rel="stylesheet" href="style-home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+    <a href="home.html" class="logo-container"> 
+        <img src="img/3bookspng.png" alt="Booknation Logo">
+        <span>Booknation</span>
+    </a>
+
+    <nav class="main-nav" style="display: flex; gap: 15px; align-items: center;">
+        <a href="index.html" class="nav-link">Login</a>
+        <button id="openSidebarBtn" class="nav-link">
+            <i class="fas fa-bookmark"></i> Salvos
+        </button>
+    </nav>
+</header>
+
+    <main>
+        <section class="search-section">
+            <h1>Descubra sua próxima grande leitura.</h1>
+            <p>Busque por título, autor ou gênero.</p>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Digite o nome de um livro ou autor...">
+                <button id="searchButton"><i class="fas fa-search"></i></button>
+            </div>
+        </section>
+
+        <section id="results-section" class="results-section">
+            <div id="results-grid" class="results-grid">
+                </div>
+            <p id="loading-message" class="hidden">Buscando...</p>
+        </section>
+    </main>
+
+    <div id="overlay" class="overlay"></div>
+
+<aside id="sidebar" class="sidebar">
+    <div class="sidebar-header">
+        <h2>Livros Salvos</h2>
+        <button id="closeSidebarBtn" class="close-btn">&times;</button>
+    </div>
+    <ul id="savedBooksList" class="saved-books-list">
+        </ul>
+</aside>
+
+    <script src="home.js"></script>
+</body>
+</html>
